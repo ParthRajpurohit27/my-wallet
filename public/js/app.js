@@ -159,7 +159,7 @@ function accountView(account) {
 }
 function render() {
     const account = openedAccount();
-    view.replaceChildren(...(account ? accountView(account) : homeView()));
+    view.replaceChildren(...(account ? accountView(account) : homeView()), el("footer", "credit", t("madeBy")));
 }
 picker.addEventListener("change", () => {
     const file = picker.files?.[0];

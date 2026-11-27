@@ -246,7 +246,7 @@ function accountView(account: Account): Node[] {
 
 function render(): void {
   const account = openedAccount();
-  view.replaceChildren(...(account ? accountView(account) : homeView()));
+  view.replaceChildren(...(account ? accountView(account) : homeView()), el("footer", "credit", t("madeBy")));
 }
 
 picker.addEventListener("change", () => {
